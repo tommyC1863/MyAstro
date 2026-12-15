@@ -1,0 +1,188 @@
+---
+const views = [
+  { name: "俯视", z: "朝向你", sign: 1 },
+  { name: "仰视", z: "背向你", sign: -1 },
+];
+---
+
+<joint-rotation class="not-prose" data-pagefind-ignore>
+  <div class="views">
+    {
+      views.map(({ name, z, sign }) => (
+        <div>
+          <div class="caption">
+            {name} ·{" "}
+            <span data-direction>{sign === 1 ? "逆时针" : "顺时针"}</span>
+          </div>
+          <svg viewBox="-132 -132 264 180" aria-hidden="true">
+            <g transform={`scale(${sign} 1)`}>
+              <path class="guide" d="M-80 0 A80 80 0 0 1 80 0" />
+              <path class="axis" d="M-114 0 H114 M0 12 V-101" />
+              <path d="M-118 0 l9 -4 v8 Z M0 -104 l-4 9 h8 Z" />
+              <g class="ink">
+                <path data-arc d="M0 -48 A48 48 0 0 0 -24 -41.57" />
+                <path data-head transform="rotate(-30)" d="M0 -48 l9 -4 v8 Z" />
+                <g data-rod transform="rotate(-30)">
+                  <rect x="-3.5" y="-80" width="7" height="80" rx="3.5" />
+                  <circle cy="-80" r="7" />
+                  <circle cy="-80" r="2.5" fill="var(--background)" />
+                </g>
+              </g>
+            </g>
+            <circle
+              r="10"
+              fill="var(--background)"
+              stroke="currentColor"
+              stroke-width="2"
+            />
+            {sign === 1 ? (
+              <circle r="3.5" />
+            ) : (
+              <path
+                d="M-5 -5 L5 5 M-5 5 L5 -5"
+                stroke="currentColor"
+                stroke-width="2"
+              />
+            )}
+            <text y="-111">+X</text>
+            <text x={-105 * sign} y="23">
+              +Y
+            </text>
+            <text y="36">+Z {z}</text>
+          </svg>
+        </div>
+      ))
+    }
+  </div>
+  <label>
+    关节角
+    <input type="range" min="-90" max="90" step="15" value="30" disabled />
+    <output data-angle>+30°</output>
+  </label>
+  <div class="coords">
+    笔尖坐标（毫米）<output data-point>X = 173.2　Y = +100.0</output>
+  </div>
+</joint-rotation>
+
+<script>
+  class JointRotation extends HTMLElement {
+    connectedCallback() {
+      const slider = this.querySelector("input")!;
+      const signed = (value: number) => (value > 0 ? "+" : "") + value;
+      slider.oninput = () => {
+        const q = slider.valueAsNumber;
+        const radians = (q * Math.PI) / 180;
+        const x = Math.cos(radians);
+        const y = Math.sin(radians);
+        const sign = Math.sign(q);
+        const direction =
+          sign > 0 ? ["逆时针", "顺时针"] : ["顺时针", "逆时针"];
+
+        // Both views share the same geometry. The lower view mirrors only the drawing.
+        this.querySelectorAll("svg").forEach(svg => {
+          svg
+            .querySelector("[data-rod]")!
+            .setAttribute("transform", `rotate(${-q})`);
+          svg
+            .querySelector("[data-arc]")!
+            .setAttribute(
+              "d",
+              `M0 -48 A48 48 0 0 ${q < 0 ? 1 : 0} ${-48 * y} ${-48 * x}`
+            );
+          svg
+            .querySelector("[data-head]")!
+            .setAttribute("transform", `rotate(${-q}) scale(${sign} 1)`);
+        });
+        this.querySelectorAll("[data-direction]").forEach((el, i) => {
+          el.textContent = q === 0 ? "零位" : direction[i];
+        });
+        const angle = signed(q) + "°";
+        slider.setAttribute("aria-valuetext", angle);
+        this.querySelector("[data-angle]")!.textContent = angle;
+        this.querySelector("[data-point]")!.textContent =
+          `X = ${(200 * x).toFixed(1)}　Y = ${y > 0 ? "+" : ""}${(200 * y).toFixed(1)}`;
+      };
+      slider.disabled = false;
+      slider.dispatchEvent(new Event("input"));
+    }
+  }
+  customElements.define("joint-rotation", JointRotation);
+</script>
+
+<style>
+  joint-rotation {
+    display: block;
+    margin: 2rem 0;
+    padding: 1.25rem 0;
+    border-block: 1px solid var(--border);
+    text-align: center;
+    font-size: 0.9375rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .views {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 0 auto 1rem;
+    max-width: 36rem;
+  }
+  .views > div + div {
+    border-inline-start: 1px dashed var(--border);
+  }
+  .caption {
+    margin-bottom: 0.6rem;
+    font-weight: 600;
+  }
+  svg {
+    width: 100%;
+    fill: currentColor;
+    text-anchor: middle;
+    font-size: 18px;
+  }
+  .axis,
+  .guide,
+  [data-arc] {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+  }
+  .guide {
+    opacity: 0.3;
+    stroke-dasharray: 3 5;
+  }
+  .ink,
+  .caption span,
+  output {
+    color: var(--accent);
+  }
+  .ink {
+    fill: currentColor;
+  }
+  label,
+  .coords {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+  }
+  input {
+    width: min(50%, 17rem);
+    accent-color: var(--accent);
+    cursor: pointer;
+  }
+  [data-angle] {
+    min-width: 4ch;
+  }
+  .coords {
+    margin-top: 0.6rem;
+    row-gap: 0;
+  }
+  @media (max-width: 540px) {
+    svg {
+      font-size: 21px;
+    }
+    .caption {
+      font-size: 0.85rem;
+    }
+  }
+</style>
