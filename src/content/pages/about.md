@@ -21,4 +21,4 @@ description: 我是 Tommy，一名生活在中国的 C++ 开发者，正在学�
 
 我喜欢足球、电影，偶尔也玩《英雄联盟》。
 
-可以从[我的第一篇博客文章](/posts/post-1/)开始读，也可以在 [GitHub](https://github.com/zhuoCheng9248) 上找到我。
+可以从[我的第一篇博客文章](/posts/post-1/)开始读，也可以在 [GitHub](https://github.com/tommyC1863) 上找到我。

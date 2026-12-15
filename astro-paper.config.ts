@@ -6,7 +6,7 @@ export default defineAstroPaperConfig({
     title: "Tommy 的博客",
     description: "Tommy 的个人博客，记录 C++ 开发、前端学习和用 Astro 搭建博客的过程。",
     author: "Tommy",
-    profile: "https://github.com/zhuoCheng9248",
+    profile: "https://github.com/tommyC1863",
     lang: "zh-cn",
     timezone: "Asia/Shanghai",
   },
@@ -23,7 +23,7 @@ export default defineAstroPaperConfig({
   socials: [
     {
       name: "github",
-      url: "https://github.com/zhuoCheng9248",
+      url: "https://github.com/tommyC1863",
       linkTitle: "我的 GitHub 主页",
     },
   ],
