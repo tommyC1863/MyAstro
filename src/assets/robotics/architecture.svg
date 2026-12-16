@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 900 828" width="900" height="828">
+<title id="title">机器人系统的任务、决策、运动与反馈</title>
+<desc id="desc">从任务管理到规划和实时控制，再到驱动和物理系统。传感器将状态反馈给控制器，感知和状态估计向规划、决策提供环境和执行结果。仿真验证、基础软件与独立安全功能横跨各层。</desc>
+<defs>
+  <marker id="go" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4 0 8Z" fill="#325a94"/></marker>
+  <marker id="fb" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4 0 8Z" fill="#047361"/></marker>
+</defs>
+<style>
+  text {font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#162c43}
+  .heading {font-size:25px;font-weight:700}
+  .sub {font-size:19px;fill:#40566f}
+  .cmd {stroke:#325a94;stroke-width:2.6;fill:none;marker-end:url(#go)}
+  .feedback {stroke:#047361;stroke-width:2.6;fill:none;marker-end:url(#fb)}
+  .label {font-size:18px;fill:#345887}
+  .green {font-size:18px;fill:#066756}
+</style>
+<rect width="900" height="828" rx="18" fill="#f8fafc"/>
+<g text-anchor="middle">
+  <text x="205" y="45" class="heading" style="fill:#325a94">任务与执行 ↓</text>
+  <text x="695" y="45" class="heading" style="fill:#047361">感知与反馈 ↑</text>
+  <rect x="32" y="70" width="346" height="94" rx="10" fill="#e6effc" stroke="#91aed4"/>
+  <text x="205" y="108" class="heading">任务管理与决策</text>
+  <text x="205" y="141" class="sub">目标分解、状态管理、恢复</text>
+  <rect x="32" y="238" width="346" height="94" rx="10" fill="#e6effc" stroke="#91aed4"/>
+  <text x="205" y="276" class="heading">运动与轨迹规划</text>
+  <text x="205" y="309" class="sub">可行路径、约束、时间安排</text>
+  <rect x="32" y="406" width="346" height="94" rx="10" fill="#e6effc" stroke="#91aed4"/>
+  <text x="205" y="444" class="heading">实时运动控制</text>
+  <text x="205" y="477" class="sub">模型前馈、误差修正</text>
+  <rect x="32" y="574" width="346" height="94" rx="10" fill="#e6effc" stroke="#91aed4"/>
+  <text x="205" y="612" class="heading">底层驱动与执行机构</text>
+  <text x="205" y="645" class="sub">总线、驱动器、电机</text>
+  <rect x="522" y="70" width="346" height="94" rx="10" fill="#e3f5ee" stroke="#7ebca9"/>
+  <text x="695" y="108" class="heading">任务状态判断</text>
+  <text x="695" y="141" class="sub">目标是否达成、是否异常</text>
+  <rect x="522" y="238" width="346" height="94" rx="10" fill="#e3f5ee" stroke="#7ebca9"/>
+  <text x="695" y="276" class="heading">感知与状态估计</text>
+  <text x="695" y="309" class="sub">位姿、地图、目标与障碍</text>
+  <rect x="522" y="406" width="346" height="94" rx="10" fill="#e3f5ee" stroke="#7ebca9"/>
+  <text x="695" y="444" class="heading">传感器与采集</text>
+  <text x="695" y="477" class="sub">关节、接触力、视觉、惯性</text>
+  <rect x="522" y="574" width="346" height="94" rx="10" fill="#e3f5ee" stroke="#7ebca9"/>
+  <text x="695" y="612" class="heading">物理系统与环境</text>
+  <text x="695" y="645" class="sub">机构运动、载荷、外部接触</text>
+  <path class="cmd" d="M205 164V235"/><path class="cmd" d="M205 332V403"/><path class="cmd" d="M205 500V571"/>
+  <path class="cmd" d="M378 621H519"/>
+  <path class="feedback" d="M695 574V503"/><path class="feedback" d="M695 406V335"/><path class="feedback" d="M695 238V167"/>
+  <path class="feedback" d="M522 453H381"/><path class="feedback" d="M522 285H381"/><path class="feedback" d="M522 117H381"/>
+  <text x="450" y="103" class="green">完成或异常</text>
+  <text x="450" y="271" class="green">环境与状态</text>
+  <text x="450" y="439" class="green">快速反馈</text>
+  <text x="450" y="607" class="label">力与运动</text>
+  <rect x="32" y="702" width="836" height="100" rx="10" fill="#edf1f6" stroke="#c9d3df"/>
+  <text x="450" y="740" class="heading">跨层支撑与验证</text>
+  <text x="450" y="777" class="sub">操作系统与通信　·　时钟与日志　·　仿真与测试　·　独立安全功能</text>
+</g>
+<g class="label">
+  <text x="223" y="206" class="label">动作目标</text>
+  <text x="223" y="374" class="label">参考轨迹</text>
+  <text x="223" y="542" class="label">控制指令</text>
+  <text x="713" y="206" class="green">状态变化</text>
+  <text x="713" y="374" class="green">观测数据</text>
+  <text x="713" y="542" class="green">物理量</text>
+</g>
+</svg>

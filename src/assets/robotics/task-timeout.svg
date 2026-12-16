@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 649.4649999999999 855.39" width="649.4649999999999" height="855.39" style="--bg:#FFFFFF;--fg:#27272A;background:#ffffff">
+<title>任务超时后如何根据设备状态决定下一步</title><style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif}</style><rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="#356288" stroke="#356288" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="#356288" stroke="#356288" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="T" data-to="P" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="225.32999999999998,62.900000000000006 225.32999999999998,84.9" fill="none" stroke="#688299" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="P" data-to="Q" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="225.32999999999998,121.80000000000001 225.32999999999996,143.8" fill="none" stroke="#688299" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Q" data-to="R" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="否" points="201.9883333333333,260.5083333333333 201.9883333333333,535.7900000000002 121.07499999999999,535.7900000000002 121.07499999999999,580.7050000000002" fill="none" stroke="#688299" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Q" data-to="A" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="是" points="248.67166666666662,260.5083333333333 248.67166666666662,295.85 329.585,295.85 329.585,350.15000000000003" fill="none" stroke="#688299" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="A" data-to="E" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="是" points="303.7733333333333,479.20833333333337 303.7733333333333,636.9900000000001 229.03499999999997,636.9900000000001 229.03499999999997,691.2900000000001" fill="none" stroke="#688299" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="A" data-to="C" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="否" points="355.39666666666665,479.20833333333337 355.39666666666665,517.02 430.135,517.02 430.135,580.7050000000002" fill="none" stroke="#688299" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C" data-to="D" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="是" points="404.32333333333327,709.7633333333334 404.32333333333327,738.19 324.46999999999997,738.19 324.46999999999997,792.49" fill="none" stroke="#688299" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C" data-to="F" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="否" points="455.94666666666666,709.7633333333334 455.94666666666666,738.19 535.8,738.19 535.8,792.49" fill="none" stroke="#688299" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="Q" data-to="R" data-label="否">
+  <rect x="106.07499999999999" y="542.7900000000002" width="29.53" height="30.3" rx="2" ry="2" fill="#ffffff" stroke="#d7e4ec" stroke-width="1" />
+  <text x="120.83999999999999" y="557.9400000000002" text-anchor="middle" font-size="11" font-weight="400" fill="#314f66" dy="3.8499999999999996">否</text>
+</g>
+<g class="edge-label" data-from="Q" data-to="A" data-label="是">
+  <rect x="314.585" y="302.85" width="29.53" height="30.3" rx="2" ry="2" fill="#ffffff" stroke="#d7e4ec" stroke-width="1" />
+  <text x="329.34999999999997" y="318" text-anchor="middle" font-size="11" font-weight="400" fill="#314f66" dy="3.8499999999999996">是</text>
+</g>
+<g class="edge-label" data-from="A" data-to="E" data-label="是">
+  <rect x="214.03499999999997" y="643.9900000000001" width="29.53" height="30.3" rx="2" ry="2" fill="#ffffff" stroke="#d7e4ec" stroke-width="1" />
+  <text x="228.79999999999995" y="659.1400000000001" text-anchor="middle" font-size="11" font-weight="400" fill="#314f66" dy="3.8499999999999996">是</text>
+</g>
+<g class="edge-label" data-from="A" data-to="C" data-label="否">
+  <rect x="415.135" y="524.02" width="29.53" height="30.3" rx="2" ry="2" fill="#ffffff" stroke="#d7e4ec" stroke-width="1" />
+  <text x="429.9" y="539.17" text-anchor="middle" font-size="11" font-weight="400" fill="#314f66" dy="3.8499999999999996">否</text>
+</g>
+<g class="edge-label" data-from="C" data-to="D" data-label="是">
+  <rect x="309.46999999999997" y="745.19" width="29.53" height="30.3" rx="2" ry="2" fill="#ffffff" stroke="#d7e4ec" stroke-width="1" />
+  <text x="324.23499999999996" y="760.34" text-anchor="middle" font-size="11" font-weight="400" fill="#314f66" dy="3.8499999999999996">是</text>
+</g>
+<g class="edge-label" data-from="C" data-to="F" data-label="否">
+  <rect x="520.8" y="745.19" width="29.53" height="30.3" rx="2" ry="2" fill="#ffffff" stroke="#d7e4ec" stroke-width="1" />
+  <text x="535.5649999999999" y="760.34" text-anchor="middle" font-size="11" font-weight="400" fill="#314f66" dy="3.8499999999999996">否</text>
+</g>
+<g class="node" data-id="T" data-label="任务超时，尚未收到最终结果" data-shape="rectangle">
+  <rect x="108.02499999999998" y="26" width="234.60999999999999" height="36.900000000000006" rx="6" ry="6" fill="#eaf1f9" stroke="#6e93b4" stroke-width="0.75" />
+  <text x="225.32999999999998" y="44.45" text-anchor="middle" font-size="13" font-weight="500" fill="#132e42" dy="4.55">任务超时，尚未收到最终结果</text>
+</g>
+<g class="node" data-id="P" data-label="暂停后续动作，核对设备状态" data-shape="rectangle">
+  <rect x="108.02499999999998" y="84.9" width="234.60999999999999" height="36.900000000000006" rx="6" ry="6" fill="#eaf1f9" stroke="#6e93b4" stroke-width="0.75" />
+  <text x="225.32999999999998" y="103.35000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#132e42" dy="4.55">暂停后续动作，核对设备状态</text>
+</g>
+<g class="node" data-id="Q" data-label="状态可信？" data-shape="diamond">
+  <polygon points="225.32999999999996,143.8 295.35499999999996,213.82500000000002 225.32999999999996,283.85 155.30499999999995,213.82500000000002" fill="#eaf1f9" stroke="#6e93b4" stroke-width="0.75" />
+  <text x="225.32999999999996" y="213.82500000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#132e42" dy="4.55">状态可信？</text>
+</g>
+<g class="node" data-id="R" data-label="保留现场，转人工核查" data-shape="rectangle">
+  <rect x="26" y="580.7050000000002" width="190.14999999999998" height="36.900000000000006" rx="6" ry="6" fill="#fff1d4" stroke="#b98435" stroke-width="0.75" />
+  <text x="121.07499999999999" y="599.1550000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#132e42" dy="4.55">保留现场，转人工核查</text>
+</g>
+<g class="node" data-id="A" data-label="目标已达成？" data-shape="diamond">
+  <polygon points="329.585,350.15000000000003 407.02,427.58500000000004 329.585,505.02000000000004 252.14999999999998,427.58500000000004" fill="#eaf1f9" stroke="#6e93b4" stroke-width="0.75" />
+  <text x="329.585" y="427.58500000000004" text-anchor="middle" font-size="13" font-weight="500" fill="#132e42" dy="4.55">目标已达成？</text>
+</g>
+<g class="node" data-id="E" data-label="补记结果，结束任务" data-shape="rectangle">
+  <rect x="141.37" y="691.2900000000001" width="175.32999999999998" height="36.900000000000006" rx="6" ry="6" fill="#e4f6ef" stroke="#3f907b" stroke-width="0.75" />
+  <text x="229.035" y="709.7400000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#132e42" dy="4.55">补记结果，结束任务</text>
+</g>
+<g class="node" data-id="C" data-label="可安全重试？" data-shape="diamond">
+  <polygon points="430.13499999999993,580.7050000000002 507.56999999999994,658.1400000000001 430.13499999999993,735.575 352.69999999999993,658.1400000000001" fill="#eaf1f9" stroke="#6e93b4" stroke-width="0.75" />
+  <text x="430.13499999999993" y="658.1400000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#132e42" dy="4.55">可安全重试？</text>
+</g>
+<g class="node" data-id="D" data-label="更新环境，重新规划" data-shape="rectangle">
+  <rect x="236.805" y="792.49" width="175.32999999999998" height="36.900000000000006" rx="6" ry="6" fill="#e4f6ef" stroke="#3f907b" stroke-width="0.75" />
+  <text x="324.47" y="810.94" text-anchor="middle" font-size="13" font-weight="500" fill="#132e42" dy="4.55">更新环境，重新规划</text>
+</g>
+<g class="node" data-id="F" data-label="终止任务并报告原因" data-shape="rectangle">
+  <rect x="448.135" y="792.49" width="175.32999999999998" height="36.900000000000006" rx="6" ry="6" fill="#fff1d4" stroke="#b98435" stroke-width="0.75" />
+  <text x="535.8" y="810.94" text-anchor="middle" font-size="13" font-weight="500" fill="#132e42" dy="4.55">终止任务并报告原因</text>
+</g>
+</svg>
